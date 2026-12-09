@@ -1,0 +1,15 @@
+web servers present in flask: Django, web2py, Flask, Bottle, CheeryPY
+REST API
+JSON
+
+
+REST API- standardized way of dealing with API on internet
+
+
+5 types of databases:
+Relational - database > tables > rows > cols  MySQL, Postgress, Oracle, SQL Server 
+NoSQL - databases> collection > documents  MONGODB, CouchDB
+Graph- databases > nodes > edges Neo4
+Key-value - database > keys > values  Redis, Riak
+
+Blob storage - database > blobs Amazon S3, Google cloud storage 
